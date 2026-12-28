@@ -1,0 +1,16 @@
+{
+  "name": "zespan-examples",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "quickstart": "tsx quickstart.ts",
+    "guard": "tsx guard-a-tool-call.ts"
+  },
+  "dependencies": {
+    "@zespan/sdk": "^1.8.13",
+    "openai": "^6.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0"
+  }
+}

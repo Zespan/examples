@@ -1,0 +1,2 @@
+strands-agents[openai]
+opentelemetry-exporter-otlp-proto-http
