@@ -2,7 +2,7 @@
 
 Small, runnable examples for [Zespan](https://zespan.com).
 
-Know when your AI agent gets it wrong, even when nothing crashes: a wrong answer, a promise it didn't keep, a tool that quietly failed. Zespan shows you the exact step, why it happened and what to change, and helps you stop it happening again with guardrails and evaluations.
+**Know when your AI agent gets it wrong, even when nothing crashes.** Zespan is the reliability platform for AI agents. It catches what your agent got wrong when nothing crashed, shows the exact step and why, and drafts the fix.
 
 | Example | What it shows |
 |---|---|
