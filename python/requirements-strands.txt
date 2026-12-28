@@ -1,2 +1,2 @@
-strands-agents[openai]
-opentelemetry-exporter-otlp-proto-http
+zespan>=1.8.14
+strands-agents[openai]>=1.16

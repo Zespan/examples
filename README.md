@@ -2,13 +2,13 @@
 
 Small, runnable examples for [Zespan](https://zespan.com).
 
-Zespan is a reliability platform for AI agents in production. It watches your agent's runs, finds mistakes that raise no error, tells you what went wrong, why, and what to change, and helps you stop it happening again with guardrails and evaluations.
+Know when your AI agent gets it wrong, even when nothing crashes: a wrong answer, a promise it didn't keep, a tool that quietly failed. Zespan shows you the exact step, why it happened and what to change, and helps you stop it happening again with guardrails and evaluations.
 
 | Example | What it shows |
 |---|---|
 | [`python/quickstart.py`](python/quickstart.py), [`typescript/quickstart.ts`](typescript/quickstart.ts) | Record an agent run with a tool call and a model call |
 | [`python/guard_a_tool_call.py`](python/guard_a_tool_call.py), [`typescript/guard-a-tool-call.ts`](typescript/guard-a-tool-call.ts) | Check a risky tool call before it runs, and stop it when a rule says no |
-| [`python/strands_agent.py`](python/strands_agent.py) | Send a [Strands Agents](https://strandsagents.com) run to Zespan with its built-in OpenTelemetry |
+| [`python/strands_agent.py`](python/strands_agent.py), [`typescript/strands-agent.ts`](typescript/strands-agent.ts) | A [Strands Agents](https://strandsagents.com) agent, recorded with its model calls and tool call |
 
 ## Before you start
 
@@ -38,13 +38,14 @@ python strands_agent.py
 
 ## TypeScript
 
-Needs Node.js 20 or newer.
+Needs Node.js 22.12 or newer.
 
 ```bash
 cd typescript
 npm install
 npm run quickstart
 npm run guard
+npm run strands
 ```
 
 Then open your project in Zespan and look at **Traces**.
