@@ -9,6 +9,7 @@ Small, runnable examples for [Zespan](https://zespan.com).
 | [`python/quickstart.py`](python/quickstart.py), [`typescript/quickstart.ts`](typescript/quickstart.ts) | Record an agent run with a tool call and a model call |
 | [`python/guard_a_tool_call.py`](python/guard_a_tool_call.py), [`typescript/guard-a-tool-call.ts`](typescript/guard-a-tool-call.ts) | Check a risky tool call before it runs, and stop it when a rule says no |
 | [`python/strands_agent.py`](python/strands_agent.py), [`typescript/strands-agent.ts`](typescript/strands-agent.ts) | A [Strands Agents](https://strandsagents.com) agent, recorded with its model calls and tool call |
+| [`python/pipecat/`](python/pipecat) | A [Pipecat](https://github.com/pipecat-ai/pipecat) voice bot with one tool. Find what went wrong in its calls, get a suggested fix, and turn on guardrails |
 
 ## Before you start
 
